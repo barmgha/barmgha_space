@@ -11,8 +11,8 @@ Barmgha Space is an app owned by Barmgha that brings together different Barmgha 
 ## Downloads
 | Platform | File | Direct Download |
 | :--- | :--- | :--- |
-| **Windows** | `Barmgha-Space-Setup-1.3.5.exe` | [Download for Windows](https://github.com/barmgha/barmgha_space/releases/download/V.1.3.5/Barmgha-Space-Setup-1.3.5.exe) |
-| **Android** | `Barmgha-Space-1.3.5.apk` | [Download for Android](https://github.com/barmgha/barmgha_space/releases/download/V.1.3.5/Barmgha-Space-1.3.5.apk) |
+| **Windows** | `Barmgha-Space-Setup.exe` | [Download for Windows](https://github.com/barmgha/barmgha_space/releases/download/app/Barmgha-Space-Setup.exe) |
+| **Android** | `Barmgha-Space.apk` | [Download for Android](https://github.com/barmgha/barmgha_space/releases/download/app/Barmgha-Space.apk) |
 
 ## Verification & Notes
 - Always download files directly from official **Barmgha** releases.
